@@ -1,1 +1,0 @@
-# sandro-guraspashvili-v4

@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+    margin-top: 70px;
+    
+
+
+
+}
+body{
+    background-color:#B068E9 ;
+}
+
+main{
+}
+
+
+
+section{
+    display: flow-root;
+    background-color: white;
+    border-radius: 23px;
+    margin-top: 129px;
+    margin-left: 280px;
+    margin-right: 240px;
+    margin-bottom: 130px;
+    opacity: 1;
+     
+}
